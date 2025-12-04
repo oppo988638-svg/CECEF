@@ -40,7 +40,7 @@
                    class="bg-teal-600 hover:bg-teal-700 text-white font-bold py-3 px-6 rounded-lg transition duration-300 shadow-md">
                     📧 Email Saya
                 </a>
-                <a href="https://github.com/akinoanna5" target="_blank"
+                <a href="https://github.com/oppo988638-svg" target="_blank"
                    class="bg-gray-800 hover:bg-gray-900 text-white font-bold py-3 px-6 rounded-lg transition duration-300 shadow-md">
                     🐙 GitHub
                 </a>
